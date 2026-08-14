@@ -1,0 +1,6 @@
+{
+  "name": "CampusSubmit",
+  "description": "College assignment management application for students and faculty with Google authentication, role-based dashboards, and assignment tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

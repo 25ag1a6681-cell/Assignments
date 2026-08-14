@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CampusSubmit</string>
+    <string name="tagline">Smart College Assignment Management</string>
+    <string name="sign_in_title">Welcome to CampusSubmit</string>
+    <string name="sign_in_subtitle">Sign in with your institutional Google account to access your courses, deadlines, and submissions.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="quick_demo_sign_in">Quick Demo Sign-In</string>
+    <string name="student_role">Student</string>
+    <string name="faculty_role">Faculty</string>
+    <string name="select_role_prompt">Select your institutional role</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_assignments">Assignments</string>
+    <string name="nav_performance">Performance</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_create_assignment">Create</string>
+    <string name="nav_submissions">Submissions</string>
+    <string name="pending_assignments">Pending</string>
+    <string name="submitted_assignments">Submitted</string>
+    <string name="graded_assignments">Graded</string>
+    <string name="upcoming_deadlines">Upcoming Deadlines</string>
+    <string name="overall_performance">Overall Performance</string>
+    <string name="active_assignments">Active Assignments</string>
+    <string name="total_submissions">Total Submissions</string>
+    <string name="pending_evaluations">Pending Evaluations</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="switch_role">Switch Role</string>
+</resources>
